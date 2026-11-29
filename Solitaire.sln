@@ -1,0 +1,43 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solitaire", "src\Solitaire\Solitaire.csproj", "{6A1F2C3D-4B5E-4F60-8A71-92B3C4D5E6F7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solitaire.Core", "src\Solitaire.Core\Solitaire.Core.csproj", "{40165355-4154-4F67-8527-292277BDD9F5}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Solitaire.Core.Tests", "tests\Solitaire.Core.Tests\Solitaire.Core.Tests.csproj", "{EE6EC96A-566C-455C-AF9F-3FCBF48627EF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{3789BFDB-545E-4C72-8DB3-87F2AEB23F6F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{D4A28B0C-4410-46B5-B9B1-56B176182448}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6A1F2C3D-4B5E-4F60-8A71-92B3C4D5E6F7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A1F2C3D-4B5E-4F60-8A71-92B3C4D5E6F7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A1F2C3D-4B5E-4F60-8A71-92B3C4D5E6F7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A1F2C3D-4B5E-4F60-8A71-92B3C4D5E6F7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40165355-4154-4F67-8527-292277BDD9F5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40165355-4154-4F67-8527-292277BDD9F5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40165355-4154-4F67-8527-292277BDD9F5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40165355-4154-4F67-8527-292277BDD9F5}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EE6EC96A-566C-455C-AF9F-3FCBF48627EF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EE6EC96A-566C-455C-AF9F-3FCBF48627EF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EE6EC96A-566C-455C-AF9F-3FCBF48627EF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EE6EC96A-566C-455C-AF9F-3FCBF48627EF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6A1F2C3D-4B5E-4F60-8A71-92B3C4D5E6F7} = {3789BFDB-545E-4C72-8DB3-87F2AEB23F6F}
+		{40165355-4154-4F67-8527-292277BDD9F5} = {3789BFDB-545E-4C72-8DB3-87F2AEB23F6F}
+		{EE6EC96A-566C-455C-AF9F-3FCBF48627EF} = {D4A28B0C-4410-46B5-B9B1-56B176182448}
+	EndGlobalSection
+EndGlobal
