@@ -3,12 +3,12 @@ using Solitaire.Core;
 
 namespace Solitaire;
 
-public partial class MainForm : Form
+public partial class SolitaireForm : Form
 {
     private readonly KlondikeGame _game;
     private int _elapsedSeconds;
 
-    public MainForm()
+    public SolitaireForm()
     {
         InitializeComponent();
 

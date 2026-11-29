@@ -1,9 +1,11 @@
-# Solitaire
+# Card Games: Solitaire and Blackjack
 
-A classic Klondike solitaire game for Windows, written in C# with Windows Forms (.NET 8).
+Two card games for Windows, written in C# with Windows Forms (.NET 8).
+When the app starts, a title screen lets you pick **Solitaire** or **Blackjack** by clicking its picture
+(or pressing 1 or 2). Closing a game, or choosing **Game > Back to Main Menu**, returns to the title screen.
 Every card is drawn in code with GDI+, so there are no image files.
 
-## Features
+## Solitaire features
 
 - Standard Klondike rules: seven tableau columns, four foundations, stock and waste
 - Draw One or Draw Three (remembered between runs)
@@ -14,6 +16,16 @@ Every card is drawn in code with GDI+, so there are no image files.
 - Auto complete once every card is face up (starts by itself, or press F5)
 - Win detection with a "play again" prompt
 - Resizable window; cards scale to fit
+
+## Blackjack features
+
+- One player against the dealer, with a 6-deck shoe that reshuffles when it runs low
+- Bet with $5, $25 and $100 chips (table limits $5 to $500), starting bankroll $1,000
+- Hit, Stand, Double Down and Split (up to four hands; split Aces get one card each)
+- Dealer peeks for blackjack and stands on all 17s; blackjack pays 3 to 2
+- The dealer's cards are drawn one at a time so you can follow along
+- Your bankroll is saved between games, and you're offered a fresh $1,000 if you run out
+- Keyboard: Enter deal, H hit, S stand, D double, P split
 
 ## Run it in Visual Studio
 
@@ -36,7 +48,7 @@ dotnet run --project src/Solitaire
 
 Run the unit tests with `dotnet test`.
 
-## How to play
+## How to play Solitaire
 
 Move all 52 cards to the four foundations at the top right, building each suit up from Ace to King.
 
@@ -50,11 +62,11 @@ Shortcuts: **F2** new game, **Ctrl+Z** undo, **F5** auto complete, **F1** help.
 
 | Project | What it is |
 | --- | --- |
-| `src/Solitaire.Core` | The game rules and state (`KlondikeGame`, `Card`, `Deck`). No UI code, so it can be unit tested. |
-| `src/Solitaire` | The Windows Forms app: `MainForm` (menus and status bar), `BoardView` (layout, painting, mouse input), `CardRenderer` (draws the cards). |
-| `tests/Solitaire.Core.Tests` | xUnit tests for the rules. |
+| `src/Solitaire.Core` | Game rules and state with no UI code, so they can be unit tested: `Card`, `Deck`, `KlondikeGame`, and `Blackjack/` (`BlackjackGame`, `BlackjackHand`, `Shoe`). |
+| `src/Solitaire` | The Windows Forms app: `TitleForm` (game picker), `SolitaireForm` + `BoardView`, `BlackjackForm` + `BlackjackTableView`, and `CardRenderer` (draws the cards for both games). |
+| `tests/Solitaire.Core.Tests` | xUnit tests for both games' rules. |
 
-## Scoring
+## Solitaire scoring
 
 | Action | Points |
 | --- | --- |

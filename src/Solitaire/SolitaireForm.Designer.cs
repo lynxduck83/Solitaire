@@ -2,7 +2,7 @@
 
 namespace Solitaire
 {
-    partial class MainForm
+    partial class SolitaireForm
     {
         /// <summary>Required designer variable.</summary>
         private System.ComponentModel.IContainer components = null;
@@ -113,7 +113,7 @@ namespace Solitaire
             // exitMenuItem
             //
             this.exitMenuItem.Name = "exitMenuItem";
-            this.exitMenuItem.Text = "E&xit";
+            this.exitMenuItem.Text = "Back to &Main Menu";
             this.exitMenuItem.Click += new System.EventHandler(this.ExitMenuItem_Click);
             //
             // helpMenu
@@ -179,7 +179,7 @@ namespace Solitaire
             this.clockTimer.Interval = 1000;
             this.clockTimer.Tick += new System.EventHandler(this.ClockTimer_Tick);
             //
-            // MainForm
+            // SolitaireForm
             //
             this.AutoScaleDimensions = new System.Drawing.SizeF(7F, 15F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
@@ -189,7 +189,7 @@ namespace Solitaire
             this.Controls.Add(this.menuStrip);
             this.MainMenuStrip = this.menuStrip;
             this.MinimumSize = new System.Drawing.Size(640, 480);
-            this.Name = "MainForm";
+            this.Name = "SolitaireForm";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "Solitaire";
             this.menuStrip.ResumeLayout(false);
